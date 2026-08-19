@@ -6,7 +6,7 @@
     resolved = {
       enable = true;
       settings.Resolve = {
-        DNSOverTLS = "true";
+        DNSOverTLS = "false";
         DNSSEC = "false";
       };
     };

@@ -18,6 +18,10 @@ with pkgs;
   ruff
   meld
 
+
+  # Repair
+  ntfs3g
+
   # Media
   scrcpy
   ffmpeg_7
@@ -32,9 +36,10 @@ with pkgs;
   mpv
   haruna
   onlyoffice-desktopeditors
-
+  yt-dlp
   # Audio
   cider-2
+  freetube
 
   # Network
   eddie

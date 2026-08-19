@@ -64,8 +64,10 @@
     material-icons
     ncurses
     jetbrains-mono
-    victor-mono
+    nerd-fonts.victor-mono
     nerd-fonts.tinos
+    nerd-fonts.lekton 
+    nerd-fonts.anonymice
   ];
 
   # Home Manager

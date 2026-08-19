@@ -18,7 +18,7 @@ fi
 echo ""
 echo "Downloading and cutting audio..."
 
-removed-app \
+yt-dlp \
   --extract-audio \
   --audio-format mp3 \
   --audio-quality 0 \
