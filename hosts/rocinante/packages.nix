@@ -17,7 +17,7 @@ with pkgs;
   ripgrep
   ruff
   meld
-
+  tailscale  
 
   # Repair
   ntfs3g
@@ -40,6 +40,7 @@ with pkgs;
   # Audio
   cider-2
   freetube
+  chromium
 
   # Network
   eddie
@@ -100,7 +101,7 @@ with pkgs;
 
   # Fun
   cowsay
-
+  wiki-tui
   # Torrent
   kdePackages.ktorrent
 ]

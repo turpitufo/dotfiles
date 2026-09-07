@@ -3,6 +3,7 @@
 
 {
   services = {
+    tailscale.enable = true;
     resolved = {
       enable = true;
       settings.Resolve = {

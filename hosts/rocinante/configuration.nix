@@ -68,6 +68,7 @@
     nerd-fonts.tinos
     nerd-fonts.lekton 
     nerd-fonts.anonymice
+    ibm-plex
   ];
 
   # Home Manager
