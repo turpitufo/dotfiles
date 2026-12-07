@@ -57,7 +57,10 @@
 
   # Universal Allow Unfree
   nixpkgs.config.allowUnfree = true;
-  nixpkgs.config.permittedInsecurePackages = [ "qtwebengine-5.15.19" ];
+  nixpkgs.config.permittedInsecurePackages = [ 
+  "qtwebengine-5.15.19" 
+  "NetworkManager-sstp-gnome-1.3.2"
+  ];
 
   # Home Manager backup settings
   home-manager.backupFileExtension = "hm-bak";

@@ -5,7 +5,9 @@
 
 with pkgs;
 [
-  # Development
+  # Developmenit
+  gnupg
+  # ladybird
   vscode
   lazygit
   android-tools
@@ -18,7 +20,7 @@ with pkgs;
   ruff
   meld
   tailscale  
-
+  omnissa-horizon-client
   # Repair
   ntfs3g
 
@@ -43,14 +45,14 @@ with pkgs;
   chromium
 
   # Network
-  eddie
+  #eddie
   dmidecode
   astroterm
   networkmanager-sstp
   zap
   filezilla
   wget
-  firefox
+  #firefox
 
   # System
   fastfetch
